@@ -1,0 +1,13 @@
+name = "Vary Me"
+filename = "Vary Me.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ihaNa8mH/versions/FWt26sH2/Vary%20Me.zip"
+hash-format = "sha512"
+hash = "4c8d5285f17339793eca20315be8e06a2ddc432c8c81c29aafb22efc5b790be97061a8fab5d7605f0671e83bb06e140f1bd3d7b9a799b87949ee392ff820e4b9"
+
+[update]
+[update.modrinth]
+mod-id = "ihaNa8mH"
+version = "FWt26sH2"

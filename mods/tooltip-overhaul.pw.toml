@@ -1,0 +1,13 @@
+name = "Tooltip Overhaul"
+filename = "tooltipoverhaul-neoforge-1.21.1-2.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vRFcG5n6/versions/6rCzIIDA/tooltipoverhaul-neoforge-1.21.1-2.1.1.jar"
+hash-format = "sha512"
+hash = "ff6672d9b0651d7ca8e80641fecd0a0bc8da39399ce9e2af2fa933370f6178d7c550ca4eda7150bfce7a665f2bb160fd607156dada33fd0d2efae468752ebd41"
+
+[update]
+[update.modrinth]
+mod-id = "vRFcG5n6"
+version = "6rCzIIDA"

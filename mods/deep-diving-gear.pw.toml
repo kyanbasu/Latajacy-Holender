@@ -1,0 +1,13 @@
+name = "Deep Diving Gear"
+filename = "deepdivinggear-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yf71FPWW/versions/Kd3fDLCy/deepdivinggear-1.2.1.jar"
+hash-format = "sha512"
+hash = "4e4589a02420b6b3567cdf894fa92cd6cb72daa4ebc9f5f598431613d22068f19e62d88881d5ae72042dce7c77075eea36eb5f22caf7e4b62774f38a1c645c03"
+
+[update]
+[update.modrinth]
+mod-id = "yf71FPWW"
+version = "Kd3fDLCy"

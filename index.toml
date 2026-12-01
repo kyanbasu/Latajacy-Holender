@@ -202,7 +202,7 @@ hash = "907fc5c90825e092430f63b8e0cdbe7c847e43d66b4269c3943aeef19263a5b9"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json"
-hash = "0ee23281e252339860a8ecd85350f888ca483d37f0a5fdc616306a22dd55886d"
+hash = "5a6a7eea562db412fe74d4ac89f2e864e96ea902ad934d2e3cc6ec7e04206708"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json.defaults.json"

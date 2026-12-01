@@ -274,6 +274,21 @@
       ],
       "name": "Stars",
       "specialEffect": "stars"
+    },
+    {
+      "name": "Create",
+      "items": [
+        "create:andesite_alloy"
+      ],
+      "namespace": "create",
+      "tooltipAppearAnimation": "unfold",
+      "effectSettings": {
+        "fluorite": {
+          "intensity": 0.5
+        }
+      },
+      "specialEffect": "rim_light, fluorite",
+      "texture": "tooltipoverhaul:textures/overlay/gear_frame.png"
     }
   ]
 }

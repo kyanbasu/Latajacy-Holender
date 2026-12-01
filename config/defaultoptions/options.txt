@@ -48,7 +48,7 @@ mouseSensitivity:0.38380281690140844
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/LowOnFire v26.2§8.zip","spelunkery:better_vanilla_gems","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/Dramatic Skys Demo 1.5.3.36.6.zip","mod/atmospherics:resourcepacks/atmospherics_pack","file/Create Style Interface 1.21.zip","loconautics_color_variants_assets"]
+resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/LowOnFire v26.2§8.zip","spelunkery:better_vanilla_gems","file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip","file/FreshAnimations_v1.11.2_1.20+.zip","file/Dramatic Skys Demo 1.5.3.36.6.zip","mod/atmospherics:resourcepacks/atmospherics_pack","file/Create Style Interface 1.21.zip","loconautics_color_variants_assets","file/Better-Leaves-9.6.zip","file/Os\u0027 Colorful Grasses (Tall).zip","file/EvenBetterEnchants_v2_r1.zip","file/Fancy Crops v1.3.zip","file/Icons v.1.14.zip","file/Vary Me.zip"]
 incompatibleResourcePacks:["spelunkery:better_vanilla_gems"]
 lastServer:
 lang:en_us
@@ -133,13 +133,13 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
 key_iris.keybind.wireframe:key.keyboard.unknown
-key_supplementaries.keybind.quiver:key.keyboard.v
 key_quark.keybind.autorun:key.keyboard.unknown
 key_quark.keybind.back:key.mouse.4
 key_quark.keybind.camera_mode:key.keyboard.f12
 key_quark.keybind.transfer_insert:key.keyboard.unknown
 key_quark.keybind.transfer_extract:key.keyboard.unknown
 key_quark.keybind.shift_lock:key.keyboard.unknown
+key_supplementaries.keybind.quiver:key.keyboard.v
 key_quark.emote.no:key.keyboard.unknown
 key_quark.emote.yes:key.keyboard.unknown
 key_quark.emote.wave:key.keyboard.unknown
@@ -189,11 +189,11 @@ key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.carry.desc:key.keyboard.unknown
 key_key.cataclysm.ability:key.keyboard.v
 key_key.cataclysm.helmet_ability:key.keyboard.c
@@ -280,6 +280,9 @@ key_key.analogleverdrag.gear_reverse:key.keyboard.r
 key_key.analogleverdrag.gear_neutral:key.keyboard.n
 key_key.analogleverdrag.debug_report:key.keyboard.unknown
 key_key.seeu.open_config:key.keyboard.f8
+key_tooltipoverhaul.binds.compare_bind:key.keyboard.left.shift
+key_tooltipoverhaul.binds.open_config:key.keyboard.unknown
+key_tooltipoverhaul.binds.pin_tooltip:key.keyboard.unknown
 key_keybinds.bettercombat.feint:key.keyboard.unknown
 key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_gui.xaero_minimap_settings:key.keyboard.unknown
@@ -331,7 +334,7 @@ key_key.ftbteams.open_gui:key.keyboard.unknown
 key_key.simplyswords.mainhand_ability:key.keyboard.unknown
 key_key.simplyswords.offhand_ability:key.keyboard.unknown
 key_key.simplytooltips.cycle_tab:key.keyboard.g
-key_key.simplytooltips.capture_gif:key.keyboard.h
+key_key.simplytooltips.capture_gif:key.keyboard.unknown
 key_key.ftbfiltersystem.get_or_filter_hotbar:key.keyboard.keypad.add
 key_key.ftbfiltersystem.get_or_filter_inv:key.keyboard.keypad.add:SHIFT
 key_key.ftbquests.quests:key.keyboard.grave.accent
@@ -412,8 +415,9 @@ key_key.sable_schematic_api.blueprint_tool.open:key.keyboard.tab
 key_key.sable_schematic_api.camera.open:key.keyboard.tab
 key_key.create_aeronautics_toolgun.open_menu:key.keyboard.tab
 key_key.create_aeronautics_toolgun.rotate_magnetic_object:key.keyboard.tab
-key_key.dashpanels.hold_to_open_wiki:key.keyboard.v
 key_key.dashpanels.hold_move_camera:key.keyboard.r
+key_key.dashpanels.hold_to_open_wiki:key.keyboard.v
+key_key.presencefootsteps.settings:key.keyboard.f10
 key_key.entityculling.toggle:key.keyboard.unknown
 soundCategory_master:0.4586092715231788
 soundCategory_music:0.0

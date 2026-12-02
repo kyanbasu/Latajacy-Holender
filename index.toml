@@ -29,10 +29,6 @@ file = "config/JLFork/justleveling-fork.titles.json5"
 hash = "cf6864ba263beff236cdd19afa0f95f7eeb2e673e6f39bac2f6491704dfbb30e"
 
 [[files]]
-file = "config/betterclouds-v1.json"
-hash = "25ee1f631b2cdb07b42855c12e29a0d6d128f8e6cb50e6c279a7646f3a9cfc19"
-
-[[files]]
 file = "config/bettercombat/client.json5"
 hash = "3b313b5d325794bd83c01c42725c0bdd7181b041cc608be420cee5007f4ec771"
 
@@ -362,11 +358,6 @@ metafile = true
 [[files]]
 file = "mods/better-advancements.pw.toml"
 hash = "93c4acd165a291c6d1e69c27b05b2747afc926b38a414712263fbc95f42da323"
-metafile = true
-
-[[files]]
-file = "mods/better-clouds.pw.toml"
-hash = "ff68a3c161324e02415d4f2b6806a3b3ebef9ea1c8fff6925ce65e6b8b9d1417"
 metafile = true
 
 [[files]]
@@ -740,6 +731,11 @@ hash = "ddef0dcf8688392f2466df8c2def631e31728ad178009431264958195c91aa14"
 metafile = true
 
 [[files]]
+file = "mods/create-sky.pw.toml"
+hash = "49e7c04c2085f6f7fb5edaba14b9051f687a88a1a285947c8a4551628eca4c6d"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
 metafile = true
@@ -777,6 +773,11 @@ metafile = true
 [[files]]
 file = "mods/createloconautics.pw.toml"
 hash = "16637e57dc2af246ba3a1ff1c2142639aa024cda15ff6f3c12fee2adf7fee679"
+metafile = true
+
+[[files]]
+file = "mods/createnuclear.pw.toml"
+hash = "446a3631f3fd84dfc49d79102149cc9ef42ae6bcdfd771ea6391b496db3649a2"
 metafile = true
 
 [[files]]

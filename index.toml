@@ -616,6 +616,11 @@ hash = "3752b1dcdfebbb1e79c97c847095153155d64636576a9c0ac11ffa6506c62922"
 metafile = true
 
 [[files]]
+file = "mods/create-cobblestone.pw.toml"
+hash = "265c47a67d9e22610bcad5418fcdf0d08fc0f051822d8a744947c97fe451ea53"
+metafile = true
+
+[[files]]
 file = "mods/create-compact-gearbox-transmisson.pw.toml"
 hash = "292b507e49c06075d9ad977b263444842a84133c5808d364fca3308c5255d4e0"
 metafile = true
@@ -663,6 +668,16 @@ metafile = true
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
 hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+metafile = true
+
+[[files]]
+file = "mods/create-dreams-and-desires.pw.toml"
+hash = "c308b557b01b6e6cc25ee8d6a1a7c78bca2b71be3ae645e40d10cf25259fabcd"
+metafile = true
+
+[[files]]
+file = "mods/create-dreams-desires-fixed-bore-blocks.pw.toml"
+hash = "ec440dec7cbf36fd551cb84a585edac4941c5453ca24f46d58088ea247c54664"
 metafile = true
 
 [[files]]
@@ -771,6 +786,11 @@ hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
 metafile = true
 
 [[files]]
+file = "mods/create-structures-arise.pw.toml"
+hash = "d07e87a42a1f882ee71b9f68fc531b1b9dcf4637f69fcf0c80322e488cf79171"
+metafile = true
+
+[[files]]
 file = "mods/create-tracks.pw.toml"
 hash = "c79dfdac7e2df5cc4026e6ead964d698b609a374701cd012a344a5735f40d4f5"
 metafile = true
@@ -803,6 +823,11 @@ metafile = true
 [[files]]
 file = "mods/createbetterfps.pw.toml"
 hash = "b6a535a801939a78f255203f7b28319773becca20cc88348f8764f4078816300"
+metafile = true
+
+[[files]]
+file = "mods/createlazytick.pw.toml"
+hash = "c8405b6b9ede390425944aa7d8a3fc6e284729518f4407ee00bc19067d2a4308"
 metafile = true
 
 [[files]]
@@ -863,6 +888,11 @@ metafile = true
 [[files]]
 file = "mods/delight-lib.pw.toml"
 hash = "c4fb5bf78ad912a20ff50767f4e5cb64fd84f04d58db0c79bc728b643acc4038"
+metafile = true
+
+[[files]]
+file = "mods/deployer.pw.toml"
+hash = "866ac076b69a26d77b0d245bc1f280eaf14d447f4af12c8dff4018b258b9046f"
 metafile = true
 
 [[files]]
@@ -981,6 +1011,11 @@ hash = "d4d15ce3e1672fcab304cf971524023e3c099f86d67073921adffb6e2ac0d5d0"
 metafile = true
 
 [[files]]
+file = "mods/escalated.pw.toml"
+hash = "528ae7ee97068e0250282f449ee8224ff6f3dfd3b66c50d7651590b43080c7a8"
+metafile = true
+
+[[files]]
 file = "mods/euphoria-patches.pw.toml"
 hash = "e0be0290332d12aa066c39ce5509bf9badc636c1b7272aee15d538bb7e90879f"
 metafile = true
@@ -988,6 +1023,11 @@ metafile = true
 [[files]]
 file = "mods/explosive-enhancement-neoforge.pw.toml"
 hash = "adaf48f66a09d2ee6176b134a065c70733aaaaf19bc75eb32c8c76973a63de59"
+metafile = true
+
+[[files]]
+file = "mods/extra-gauges.pw.toml"
+hash = "0a9dd2a94da8c6577d4317536217b1276137c596cc379c70110ff748068d0278"
 metafile = true
 
 [[files]]
@@ -1321,6 +1361,11 @@ hash = "b3e831b3e4d6ddbf23806b0fec6087eca264af1ebc04e747c89024972aaa8607"
 metafile = true
 
 [[files]]
+file = "mods/numismatics.pw.toml"
+hash = "840eb517a83c586b9f543ab9781d4c8529b6fedf2d679f411577c7a583e50fe5"
+metafile = true
+
+[[files]]
 file = "mods/oceans-delight.pw.toml"
 hash = "7bf7c8369bd28212a1e294c60310ccb72f1eb773630970e6ab106ae666766cd3"
 metafile = true
@@ -1548,6 +1593,11 @@ metafile = true
 [[files]]
 file = "mods/simplycataclysm.pw.toml"
 hash = "4fd1283e3f2e8dad4c3023f8a77cb071086e5ebcc83f022a1cb060f41b18695a"
+metafile = true
+
+[[files]]
+file = "mods/simulated-gauges.pw.toml"
+hash = "b131faa1c8ca8217f5d52612d4b41f8f8f019488f6b1e3bfee065ca82c21bdfb"
 metafile = true
 
 [[files]]

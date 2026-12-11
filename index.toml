@@ -1106,6 +1106,11 @@ hash = "aff6f31f93183558df77115c584799f60babbd5e28c03d8d1b28dbf03fdd6d95"
 metafile = true
 
 [[files]]
+file = "mods/geophilic.pw.toml"
+hash = "a25c9bea00a19293f8b2c5958dea71e60fbe6db7800693862c3e8f624750f4b6"
+metafile = true
+
+[[files]]
 file = "mods/glaidens-audio-aeronautics-compat.pw.toml"
 hash = "003830475fbab1c0544c73554ad9127dfa7f31411f6bf11581f3d357500a09d5"
 metafile = true
@@ -1688,11 +1693,6 @@ metafile = true
 [[files]]
 file = "mods/tectonic.pw.toml"
 hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
-metafile = true
-
-[[files]]
-file = "mods/terralith.pw.toml"
-hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
 metafile = true
 
 [[files]]

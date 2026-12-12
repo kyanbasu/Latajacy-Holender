@@ -121,10 +121,6 @@ file = "config/openloader/options.json"
 hash = "aecd2d223c33257182654d3e8d5286c414508706fa0f0f33b868d4c1c9b7b786"
 
 [[files]]
-file = "config/openloader/packs/Aeronautics Tweaks Datapack.zip"
-hash = "adf6cfe44828ae2dab6d59a643712dcb1f0a7ffc4cb79a30535b85f88e22129c"
-
-[[files]]
 file = "config/openloader/packs/Aeronautics Tweaks Datapack/data/aeronautics_tweaks/neoforge/biome_modifier/add_andesite_boulders.json"
 hash = "40eb00406fb81fb55de4fe2aeed61cebee6b7b08f2a2a009bee4e1bc9bda8ef1"
 
@@ -139,6 +135,10 @@ hash = "8389e83967a4551a440b49bb6ac59b12331bd0359ef42321fc8a7141f168396c"
 [[files]]
 file = "config/openloader/packs/Aeronautics Tweaks Datapack/data/aeronautics_tweaks/worldgen/placed_feature/andesite_boulder.json"
 hash = "3387d181d06c7e554341043207bcfb8f63bebcd3f42ed3ad1a7c9880476088c9"
+
+[[files]]
+file = "config/openloader/packs/Aeronautics Tweaks Datapack/data/aeronauticsdiscovery/structure/balloon_loot.nbt"
+hash = "96cccefc229d32a727e48db687ead2fba692fb569c4a55ec7bf31c3344841587"
 
 [[files]]
 file = "config/openloader/packs/Aeronautics Tweaks Datapack/data/minecraft/recipe/andesite.json"
@@ -250,7 +250,7 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "532b087fb902469b21ed110c9b6d6d51951368aa4f391c30987ba0a002ddb2bb"
+hash = "b242eaacde75699575e83d955974863fa986e53aa0489dca1852321b7842727c"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
@@ -1420,11 +1420,6 @@ hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
-file = "mods/pf-neoforge.pw.toml"
-hash = "1ef7ce6d5fe6e584914680f5463508996f0dd1c2bdbc051b8b3b050c85e134ff"
-metafile = true
-
-[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
@@ -1437,6 +1432,11 @@ metafile = true
 [[files]]
 file = "mods/ponder-kjs.pw.toml"
 hash = "763ca3a7d927dfd1ece4d8cc2aedce1acf29614cf7d58b77234f8c748d5f7802"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps-neoforge.pw.toml"
+hash = "f90a8a7a49423acc35b69a88a1628a3717f3563e02d2256894b13b7aaf9831c8"
 metafile = true
 
 [[files]]

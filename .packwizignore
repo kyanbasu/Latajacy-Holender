@@ -2,5 +2,9 @@
 .vscode/**
 *.mrpack
 /*.zip
+*.log
+logs/**
+crash-reports/**
+__pycache__/**
 metrics/**
 tools/**

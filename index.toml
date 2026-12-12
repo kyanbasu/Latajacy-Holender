@@ -2,15 +2,15 @@ hash-format = "sha256"
 
 [[files]]
 file = "OPTIMIZATIONS.md"
-hash = "d9bc1794b311b59746cfdcbd96288e97a859f270056ab545c4001cc284dc349a"
+hash = "2812afc30114b1cf2396942f4b26572ba5965225dd49c391072668e356a46d94"
 
 [[files]]
 file = "README.md"
-hash = "94f3493ea8d36a7d59e3ded34cfe5b503fd92825fb6066eef07d30a17bb8a7d8"
+hash = "268635f2aba2a19edb54fb8eba5d4f00b06df3b191292fa9af97156c9764dc9f"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "04b0e03b2fc25ac967777b074821ed741cf3c708e92fce5934b93559ed99dc19"
+hash = "2626b3da944a148109d10ef89e095eadbdf5fce310ecb5067c5e6551fa1266fe"
 
 [[files]]
 file = "config/JLFork/justleveling-fork.client.json"
@@ -74,7 +74,7 @@ hash = "43279d451da1674028c9556a852b39fd36c11fb6d36cfee968b7a08c9831e535"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "7ca28013aadeb79ebf91185a205487784e8d6adbd6c8cea7fd8ca550aef17d83"
+hash = "0bf93b6dd4b32540f1210f2854f65b30acd4bedb4ea92b60f5acc2da304f16e1"
 
 [[files]]
 file = "config/defaultoptions/servers.dat"
@@ -170,7 +170,7 @@ hash = "086c61695c31826b3fbcd4e5f55be8f42c3e4f25d6e1d3ffb680588a7457d2bc"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "9c010064807e6e88509dcbbeee0f0d860ef65103550fc7933fe6abd1cc909d16"
+hash = "03b9545f73258e587e07f5e682d8ba332fa5e7c489a1d6216348c17d98305d75"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -919,11 +919,6 @@ hash = "1a8ad607578c4a2aeb870dec14499267ebcedf7a8f196a4a4b4012134d58c7cc"
 metafile = true
 
 [[files]]
-file = "mods/distant-horizons-seedgen.pw.toml"
-hash = "b9788c7248ce8898cfdfc489cc994619dd545fdd9ee72fc5a610c638b579e354"
-metafile = true
-
-[[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
@@ -1386,6 +1381,11 @@ metafile = true
 [[files]]
 file = "mods/noisium.pw.toml"
 hash = "b3e831b3e4d6ddbf23806b0fec6087eca264af1ebc04e747c89024972aaa8607"
+metafile = true
+
+[[files]]
+file = "mods/notenoughcrashes.pw.toml"
+hash = "09ba6db54e6f13fafa1e12a9adcd83db9137617d631288579f520ab11b4bfe9a"
 metafile = true
 
 [[files]]

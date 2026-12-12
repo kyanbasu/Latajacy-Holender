@@ -207,6 +207,13 @@ Network and sync settings balance completeness against stutter:
 > from the server. If a client sees missing trees or structures, check the server's
 > `config/DistantHorizons.toml` first. Installing the client pack on the server (or the server
 > variant with an old config) is the usual cause.
+>
+> **SeedGen is intentionally not installed.** The 0.9.1 build predates DH 3.4 and fails to
+> apply its `WorldGeneratorInjector` accessor on 3.4.1. That error aborts DH's
+> `ServerLevelModule` request thread, so the server stops answering LOD requests and only
+> vanilla chunks around the player remain. DH's native server-side generator is used instead.
+> Re-add SeedGen only after a DH 3.4.1-compatible build exists and the server log no longer
+> contains `InvalidAccessorException` / `Mixin apply for mod seedrenderer failed`.
 
 ### When LODs look stale
 
@@ -249,7 +256,9 @@ means less server-thread time per tick and slightly less precise contraptions.
 ServerCore lowers entity ticking when the server is over budget and can skip distant entities:
 
 - Client host: `target-mspt = 17`, activation ranges enabled with conservative 64–96 block radii.
-- Dedicated server: `target-mspt = 50`, default activation ranges (tick-load based tuning only).
+- Dedicated server: `target-mspt = 50`, activation range disabled so every loaded entity ticks
+  and farms/contraptions behave predictably; ServerCore only starts reducing settings when the
+  server exceeds the 50 MSPT budget.
 
 Create contraptions and minecarts are exempt from activation-range skipping so automation keeps
 working. Nearby gameplay is unchanged; the savings come from entities far from players.
@@ -276,6 +285,9 @@ them blindly with `packwiz update --all`:
   `sodium$getTexU/sodium$getTexV`) that Veil 4.3.2 (used by Sable) still needs.
 - **Flerovium 1.2.0** — 1.2.1 hard-requires Sodium ≥ 0.8.14-beta.2 and refuses to load with the
   stable Sodium above.
+- **Distant Horizons SeedGen is not installed** — 0.9.1 targets pre-3.4 DH internals and
+  crashes DH's server request thread on 3.4.1. Use DH's built-in server-side generator until a
+  compatible SeedGen release is available.
 
 If you upgrade Sodium, check Veil/Sable and Flerovium together, not one at a time.
 

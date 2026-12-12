@@ -20,8 +20,8 @@ The pack is designed to be played both in singleplayer and on a dedicated server
 ### World generation
 - **Tectonic**, **Regions Unexplored**, **Geophilic**, **Biolith**, **No Man's Land** and
   **Spelunkery** for varied, large-scale terrain, biomes and caves.
-- **Distant Horizons** with **SeedGen**, so the far LOD horizon matches the real world seed,
-  including terrain shape, trees and structures.
+- **Distant Horizons** with server-side generation, so the far LOD horizon is built from the
+  same seed, terrain mods and structures as the world you play in.
 - **Distant Horizons** LODs are configured at BLOCK resolution, Medium quality, a 128-chunk
   radius. Final LOD detail and structure generation are kept on.
 

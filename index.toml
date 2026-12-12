@@ -77,6 +77,10 @@ file = "config/defaultoptions/options.txt"
 hash = "7ca28013aadeb79ebf91185a205487784e8d6adbd6c8cea7fd8ca550aef17d83"
 
 [[files]]
+file = "config/defaultoptions/servers.dat"
+hash = "83a3e93d3edf352de5a9501f0f9e75be908fac609bded1db57d27f9649c0d87b"
+
+[[files]]
 file = "config/dimensional_tears-common.toml"
 hash = "dbcafb97dab7ffd6ff80e256484b876a7dfd88cde639fd92003b21b63af88373"
 

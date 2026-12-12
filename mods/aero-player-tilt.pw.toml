@@ -1,0 +1,13 @@
+name = "Aeronautics Player Tilt"
+filename = "aero_player_tilt-0.3.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5206bb465108fbfce42b6931f6e3c0d3284acc86"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9943834
+project-id = 1681706

@@ -26,7 +26,7 @@ dynamic:
   # Enables dynamic performance checks.
   enabled: true
   # The average MSPT to target.
-  target-mspt: 17
+  target-mspt: 30
   # The default values for dynamic settings.
   # If left unspecified, the maximum value will be used.
   # Note: adding view / simulation distance here will override their value in server.properties.
@@ -247,7 +247,7 @@ activation-range:
   # ► Available typeof classes: mob, monster, raider, neutral, ambient, animal, water_animal, flying_animal, flying_monster, villager, projectile.
   custom-activation-types:
     - name: 'raider'
-      activation-range: 96
+      activation-range: 64
       tick-interval: 20
       wakeup-interval: 20
       extra-height-up: true
@@ -256,7 +256,7 @@ activation-range:
         - 'typeof:raider'
 
     - name: 'water'
-      activation-range: 64
+      activation-range: 32
       tick-interval: 20
       wakeup-interval: 60
       extra-height-up: false
@@ -265,7 +265,7 @@ activation-range:
         - 'typeof:water_animal'
 
     - name: 'villager'
-      activation-range: 64
+      activation-range: 16
       tick-interval: 20
       wakeup-interval: 30
       extra-height-up: false
@@ -274,7 +274,7 @@ activation-range:
         - 'typeof:villager'
 
     - name: 'zombie'
-      activation-range: 64
+      activation-range: 32
       tick-interval: 20
       wakeup-interval: 20
       extra-height-up: true
@@ -284,7 +284,7 @@ activation-range:
         - 'minecraft:husk'
 
     - name: 'monster-below'
-      activation-range: 64
+      activation-range: 32
       tick-interval: 20
       wakeup-interval: 20
       extra-height-up: true
@@ -296,7 +296,7 @@ activation-range:
         - 'minecraft:hoglin'
 
     - name: 'flying-monster'
-      activation-range: 96
+      activation-range: 64
       tick-interval: 20
       wakeup-interval: 20
       extra-height-up: true
@@ -306,7 +306,7 @@ activation-range:
         - 'minecraft:phantom'
 
     - name: 'monster'
-      activation-range: 96
+      activation-range: 32
       tick-interval: 20
       wakeup-interval: 20
       extra-height-up: true
@@ -315,7 +315,7 @@ activation-range:
         - 'typeof:monster'
 
     - name: 'animal'
-      activation-range: 64
+      activation-range: 16
       tick-interval: 20
       wakeup-interval: 60
       extra-height-up: false
@@ -325,7 +325,7 @@ activation-range:
         - 'typeof:ambient'
 
     - name: 'creature'
-      activation-range: 64
+      activation-range: 32
       tick-interval: 20
       wakeup-interval: 30
       extra-height-up: false

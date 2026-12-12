@@ -1,3 +1,5 @@
 .vscode/
 *.mrpack
+/*.zip
+__pycache__/
 metrics/

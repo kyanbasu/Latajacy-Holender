@@ -1,4 +1,4 @@
-_version = 5
+_version = 6
 
 [client]
 	#
@@ -27,7 +27,7 @@ _version = 5
 				# Note: this is a best effort number. 
 				# The actual render distance may be above or below this number 
 				# depending on your other graphic settings.
-				lodChunkRenderDistanceRadius = 256
+				lodChunkRenderDistanceRadius = 128
 				#
 				# This indicates how far apart drops in LOD quality are. 
 				# 
@@ -98,8 +98,10 @@ _version = 5
 				# 
 				# AS_GRASS: all sides of dirt LOD's render using the top (green) color. 
 				# FADE_TO_DIRT: sides fade from grass to dirt. 
-				# AS_DIRT: sides render entirely as dirt.
-				grassSideRendering = "FADE_TO_DIRT"
+				# AS_DIRT: sides render entirely as dirt. 
+				# GRASS_TOP_BLOCK: the top block shows the grass side texture, the rest renders as dirt. 
+				#   Falls back to FADE_TO_DIRT on LODs wider than a block or where textures aren't drawn.
+				grassSideRendering = "GRASS_TOP_BLOCK"
 				#
 				# If true LODs will fade away as you get closer to them. 
 				# If false LODs will cut off abruptly at a set distance from the camera. 
@@ -318,7 +320,7 @@ _version = 5
 				# Example: "minecraft:grass_block,nylium" 
 				# 
 				# Changes require a restart.
-				blocksDontUseSideTextureCsv = "grass_block,mycelium,nylium,dirt_path,grass"
+				blocksDontUseSideTextureCsv = "grass_block,mycelium,podzol,nylium,dirt_path,grass"
 				#
 				# A comma separated list of tag names 
 				# that DH will render their sides using the bottom texture. 
@@ -339,6 +341,30 @@ _version = 5
 				# 
 				# Changes require a restart.
 				blocksAlwaysRasterizeTextureCsv = "minecraft:beacon"
+
+			[client.advanced.graphics.model]
+				#
+				# If true nearby LODs will render blocks with their real shape 
+				# instead of full cubes. 
+				# If false all LODs render as full cubes. 
+				#  
+				# Only applies to the highest detail LODs.
+				enableBlockModels = true
+				#
+				# If true blocks without collision (plants, flowers) 
+				# also render with their block model. 
+				#  
+				# Turned off when LOD block models are turned off.
+				enableNonCollidingBlockModels = true
+				#
+				# A comma separated list of block resource locations 
+				# that DH won't render with their model. 
+				# Partial matches/incomplete resource locations will also match. 
+				# 
+				# Example: "minecraft:oak_fence,stairs" 
+				# 
+				# Changes require a restart.
+				blocksDontRenderModelCsv = ""
 
 			[client.advanced.graphics.noiseTexture]
 				#
@@ -434,13 +460,17 @@ _version = 5
 				waterSubSurfaceBlockReplacementCsv = "minecraft:kelp,minecraft:tall_seagrass,minecraft:seagrass"
 				#
 				# A comma separated list of block resource locations that will be removed 
-				# when on top of water.
+				# when on top of water. 
+				# Blocks drawn with their block model aren't removed.
 				waterSurfaceBlockReplacementCsv = "minecraft:lily_pad"
 				#
 				# Defines what blocks should be rendered as LODs. 
 				# 
 				# NONE: Include all blocks in the LODs 
-				# NON_COLLIDING: Only render solid blocks in the LODs (tall grass, torches, etc. will be ignored)
+				# NON_COLLIDING: Only render solid blocks in the LODs (tall grass, torches, etc. will be ignored) 
+				# 
+				# Blocks drawn with their block model aren't ignored, 
+				# plants drawn as models are set by enableNonCollidingBlockModels.
 				blocksToIgnore = "NON_COLLIDING"
 				#
 				# Should the blocks underneath avoided blocks gain the color of the avoided block? 
@@ -496,7 +526,7 @@ _version = 5
 		[client.advanced.autoUpdater]
 			#
 			# Automatically check for updates on game launch?
-			enableAutoUpdater = true
+			enableAutoUpdater = false
 			#
 			# Should Distant Horizons silently, automatically download and install new versions? 
 			# This setting is force disabled on dedicated servers for stability reasons.
@@ -702,7 +732,7 @@ _version = 5
 		# but may cause server/simulation lag. 
 		# Note: unlike other modes this option DOES save generated chunks to 
 		# Minecraft's region files.
-		chunkGeneratorMode = "FEATURES"
+		chunkGeneratorMode = "INTERNAL_SERVER"
 		#
 		# If the Minecraft server thread is taking too long 
 		# Distant Horizons will pause world gen to reduce server stuttering/lag.
@@ -818,7 +848,7 @@ _version = 5
 	[common.multiThreading]
 		#
 		# How many threads should be used by Distant Horizons?
-		numberOfThreads = 2
+		numberOfThreads = 5
 		#
 		# A value between 1.0 and 0.0 that represents the percentage 
 		# of time each thread can run before going idle. 
@@ -826,13 +856,13 @@ _version = 5
 		# This can be used to reduce CPU usage if the thread count 
 		# is already set to 1 for the given option, or more finely 
 		# tune CPU performance.
-		threadRunTimeRatio = "0.6"
+		threadRunTimeRatio = "0.8"
 		#
 		# What Java thread priority should DH's primary thread pools run with? 
 		# 
 		# You probably don't need to change this unless you are also 
 		# running C2ME and are seeing thread starvation in either C2ME or DH.
-		threadPriority = 3
+		threadPriority = 5
 
 	[common.logging]
 		#
@@ -945,7 +975,7 @@ _version = 5
 	#
 	# How many LOD generation requests per second should a client send? 
 	# Also limits the number of client requests allowed to stay in the server's queue.
-	generationRequestRateLimit = 10
+	generationRequestRateLimit = 20
 	#
 	# Defines the distance allowed to generate around the player.
 	maxGenerationRequestDistance = 4096
@@ -957,19 +987,19 @@ _version = 5
 	realTimeUpdateDistanceRadiusInChunks = 128
 	#
 	# If true, clients will receive updated LODs when joining or loading new LODs.
-	synchronizeOnLoad = false
+	synchronizeOnLoad = true
 	#
 	# How many LOD sync requests per second should a client send? 
 	# Also limits the amount of player's requests allowed to stay in the server's queue.
-	syncOnLoadRateLimit = 10
+	syncOnLoadRateLimit = 50
 	#
 	# Defines the distance allowed to be synchronized around the player. 
 	# Should be the same or larger than maxGenerationRequestDistance in most cases.
-	maxSyncOnLoadRequestDistance = 2048
+	maxSyncOnLoadRequestDistance = 4096
 	#
 	# Maximum per-player speed for uploading LODs to the clients, in KB/s.
 	# Value of 0 disables the limit.
-	playerBandwidthLimit = 300
+	playerBandwidthLimit = 500
 	#
 	# Maximum global speed for uploading LODs to the clients, in KB/s.
 	# Value of 0 disables the limit.

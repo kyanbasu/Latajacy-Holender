@@ -1,12 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "OPTIMIZATIONS.md"
+hash = "d9bc1794b311b59746cfdcbd96288e97a859f270056ab545c4001cc284dc349a"
+
+[[files]]
 file = "README.md"
-hash = "86848c15572191d9ae287e654e8df46db2b27b519ab154467f4d5c0982576859"
+hash = "94f3493ea8d36a7d59e3ded34cfe5b503fd92825fb6066eef07d30a17bb8a7d8"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "ff385e3d1f68386ccb4359006e68ad75d5d8ab3363b982f8a10bec98db097b9c"
+hash = "04b0e03b2fc25ac967777b074821ed741cf3c708e92fce5934b93559ed99dc19"
 
 [[files]]
 file = "config/JLFork/justleveling-fork.client.json"
@@ -38,7 +42,7 @@ hash = "754feb4474a3f4d9fe6bd08f38c248fd5a796ed51f38d7d5704680250f3a34ca"
 
 [[files]]
 file = "config/bettercombat/server.json5"
-hash = "b4d8fd935d23f528a177e95c8a45be52fa5f3e4cd2671802be1f44c80aef724a"
+hash = "3f50d34e55861d3ca4d9557bf21c154d297abe01f37d11c6a84d70a2255b5e83"
 
 [[files]]
 file = "config/bettercombat/weapon_trails.json"
@@ -46,11 +50,11 @@ hash = "fd14cc025b6d6c54bc2ddff136f0298c0ba132dbe98c2c9c845b47b8286fc45c"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "3623347f967208dc41e83e351c7694b7f6f01decef6d9a3cc9d17aef204fe05a"
+hash = "42297e665fe67b3abdd513381c56c0b9829e96d58499d7548ecebc335b1e724a"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "8fc8d3523f6924d2a77b461e3aae15d8537d8d3300f403403380dc2058cbd5ff"
+hash = "e47861413f5959ce33e440d86283efd2e686e3cb272662cc91ff90094c7b07f1"
 
 [[files]]
 file = "config/chloride-client.toml"
@@ -94,7 +98,7 @@ hash = "fb5b6a2d4c51f273bbd8e2878f3d15439ea7268a43ec1ed5391b58e15096ea5e"
 
 [[files]]
 file = "config/iris.properties"
-hash = "dbfe2d8acd2d6075ea28bee9e0dd4a15344d9e8570222a02328f0f08b911ab23"
+hash = "f9eaa911f9c4ecaaa1b0412dde55cec4f1e14626fdd477583a4284250fcd9e2c"
 
 [[files]]
 file = "config/locatorbar.json"
@@ -106,7 +110,7 @@ hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "a02e579cd600c78a7a0ccda56a35a5912472fd5f31ffc4a0d83b57928294d6f1"
+hash = "165ac57e101aa16f59d51d3e39ade6bfe19818f50c90a8c260bf08b6e2ddd808"
 
 [[files]]
 file = "config/moreculling.toml"
@@ -158,11 +162,11 @@ hash = "1a123c44584b2df54c2e71cd43bdb45b503c0f0a7a0c8e45b78e094b1d0f1994"
 
 [[files]]
 file = "config/sable-server.toml"
-hash = "b56b169d0f244b32f0c9a9b58e70669c78f6a8b529b9f1e56fe2ffc028b8fa3f"
+hash = "086c61695c31826b3fbcd4e5f55be8f42c3e4f25d6e1d3ffb680588a7457d2bc"
 
 [[files]]
 file = "config/servercore/config.yml"
-hash = "b03ec7f9abd18a2d46afd82646a9a74e70adeba39d2287e590f1cc66b3c3cdb8"
+hash = "9c010064807e6e88509dcbbeee0f0d860ef65103550fc7933fe6abd1cc909d16"
 
 [[files]]
 file = "config/servercore/optimizations.yml"
@@ -174,7 +178,7 @@ hash = "6dfd7e6dfd8bb89d93c9eadc92716a7d8cd05005f526beec8174db4ca3ebb019"
 
 [[files]]
 file = "config/simple-rpc/simple-rpc.toml"
-hash = "7c2ad7e5964e0d4545670d5d54d654ac3633068788adfb82fb3875c6b232dff9"
+hash = "b0a8656bb73a38f0afd114d6982ed28ea98b865e370da1925310654a1f538067"
 
 [[files]]
 file = "config/simplytooltips/config.toml"
@@ -186,15 +190,15 @@ hash = "0890e10174687c70bdc5857a4d7e6e925958d77ba42941718f4c12fb16592749"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "78b54e3b85358664a020526435061a6c1a6280d8b6935a8dd3df32767e879429"
+hash = "aeaab77ae6b967ce3096385bb44bc603f51884c472506f29b767786adc7f4424"
 
 [[files]]
 file = "config/sol_valheim_reforged-common.toml"
-hash = "9cf60abd268cac06262a35e570be7665028753c225e7b0753fa837655689b026"
+hash = "753255bab17ea1e259ea39ecabb5ca3cc1aceb514f71f0903af34b44d14e37e0"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "907fc5c90825e092430f63b8e0cdbe7c847e43d66b4269c3943aeef19263a5b9"
+hash = "07d72b281a81493b84e1e9edbf83893147a00594fba68af1aefdf577c3781d8b"
 
 [[files]]
 file = "config/tooltipoverhaul/custom_frames.json"
@@ -210,7 +214,7 @@ hash = "72065dbd6997f9bae4dab9ec251731255e167a2f12cd4b3e778b3829b63ae3e3"
 
 [[files]]
 file = "config/world_preview/config.json"
-hash = "b4ca026ab656d84d027b60f7f0b3c73c0ffe9eeebc9a849a216989b0b6a968bc"
+hash = "9481ab3a38b0d79e224eaf893ae5e5a96f8d50adfa858e756b0015ef25d3ab8a"
 
 [[files]]
 file = "config/xaero/lib/client.cfg"
@@ -288,6 +292,11 @@ metafile = true
 [[files]]
 file = "mods/advancement-plaques.pw.toml"
 hash = "2b02594380f31aa857c89d296afb53bec67621b491956be09a54ab6845552e2a"
+metafile = true
+
+[[files]]
+file = "mods/aero-player-tilt.pw.toml"
+hash = "8d0145893f45f83050b3a41e4ff48a6bdd92545b97567bb766990420b1944962"
 metafile = true
 
 [[files]]
@@ -588,6 +597,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-assembly-animations.pw.toml"
+hash = "02e505dae07af7359ce13faaea977708358e3a2d304c7f99def84ecdb2bd2633"
 metafile = true
 
 [[files]]
@@ -907,7 +921,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "0c20fea3407ed0db85b4b171f1820a24987f2659946fadd30bae044205041b09"
+hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
@@ -1203,6 +1217,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/jeiemi-optimizations.pw.toml"
+hash = "82e9d7af0afbdc36240539d48fc31673e0d379fbb0b91fc0adaac48853a79c3d"
 metafile = true
 
 [[files]]
